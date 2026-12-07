@@ -20,6 +20,11 @@
 						>
 					</li>
 					<li>
+						<a href="/coaching" class="text-sm text-white/70 hover:text-white transition-colors"
+							>Coaching</a
+						>
+					</li>
+					<li>
 						<a href="/offerings" class="text-sm text-white/70 hover:text-white transition-colors"
 							>Offerings</a
 						>

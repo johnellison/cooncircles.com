@@ -98,9 +98,14 @@
 								<li>• Navigate power, conflict, and decision-making with integrity</li>
 								<li>• Develop leadership capacity required to sustain what you are creating</li>
 							</ul>
-							<Button variant="default" size="default" asChild>
-								<a href="https://calendly.com/fatma-ghedira/30min">Book time with me</a>
-							</Button>
+							<div class="flex flex-wrap gap-4">
+								<Button variant="default" size="default" asChild>
+									<a href="https://calendly.com/fatma-ghedira/30min">Book time with me</a>
+								</Button>
+								<Button variant="outline" size="default" asChild>
+									<a href="/coaching">About my coaching</a>
+								</Button>
+							</div>
 						</div>
 					</div>
 

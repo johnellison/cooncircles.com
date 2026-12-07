@@ -16,6 +16,12 @@
 
 			<div class="hidden md:flex items-center space-x-8">
 				<a
+					href="/coaching"
+					class="text-sm font-medium transition-colors hover:text-white/80 {isActive('/coaching') ? 'text-white' : 'text-white/70'}"
+				>
+					Coaching
+				</a>
+				<a
 					href="/offerings"
 					class="text-sm font-medium transition-colors hover:text-white/80 {isActive('/offerings') ? 'text-white' : 'text-white/70'}"
 				>
