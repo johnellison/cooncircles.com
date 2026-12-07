@@ -7,28 +7,28 @@
 
 	const painPoints = [
 		{
-			title: 'You are the one everyone comes back to.',
-			body: 'When something breaks, you step in yourself, even after you built a team so you would not have to.'
+			title: '"Everyone relies on me, and I don\'t know where I end."',
+			body: 'Being the one everyone counts on has become part of who you are. Responsibility has quietly turned into over-responsibility.'
 		},
 		{
-			title: 'Family is on the team.',
-			body: 'Every business decision is also a family decision, and the line between the two is all over the place.'
+			title: '"Everything comes back to me."',
+			body: 'You built a team, and still every decision and every crisis lands on your desk. Nobody else seems to take ownership.'
 		},
 		{
-			title: 'Your managers wait to be rescued.',
-			body: 'They bring you the problem instead of a plan, and you take it, because it is faster.'
+			title: '"I\'m a different person with my family than at work."',
+			body: 'You are patient and clear in one place, and short or silent in another. What you learned in one world doesn\'t travel to the other.'
 		},
 		{
-			title: 'You override your intuition.',
-			body: 'You knew, and you went with the room anyway. Then you carry the anger at yourself.'
+			title: '"I can\'t set a boundary without feeling guilty."',
+			body: 'Saying no feels like abandoning someone, so you say yes, and then you carry the resentment.'
 		},
 		{
-			title: 'There is no space that is only yours.',
-			body: 'No time alone, feelings that have had nowhere to go for years, and rest that is always next month.'
+			title: '"I know what I believe, but I struggle to act on it."',
+			body: 'There is a gap between your values and the way you actually lead, decide and relate, and you can feel it.'
 		},
 		{
-			title: 'You keep your word to everyone except yourself.',
-			body: 'You hold the standard for everyone around you, and quietly let yourself off the hook.'
+			title: '"How do I grow without abandoning my people?"',
+			body: 'Your ambition pulls you forward, the expectations you grew up with pull you back, and you keep repeating patterns you inherited.'
 		}
 	];
 
@@ -63,28 +63,78 @@
 		}
 	];
 
-	// Add new testimonials here: name, role, quote, and an optional photo in /static/testimonials/.
-	const testimonials = [
+	// Featured testimonials, with photos in /static/testimonials/.
+	const featured = [
 		{
 			name: 'Hayfa Sdiri',
 			role: 'Chief Impact Officer, Rivet',
 			photo: '/testimonials/hayfa-sdiri.webp',
 			quote:
-				"Fatma has the gift of curating spaces that feel like home. She guides you back to yourself, with glimpses of who you're meant to be. I've had the ultimate pleasure of witnessing her work this magic in one-on-one and group settings, virtually and in real life."
+				"Fatma has the gift of curating spaces that feel like home. She guides you back to yourself, with glimpses of who you're meant to be. I've had the ultimate pleasure of witnessing her work this magic in one-on-one and group settings, virtually and in real life. She brings wisdom beyond her years, borrowed across time and space, and effortlessly weaves it into the present."
 		},
 		{
 			name: 'Soumeya Rachedi',
 			role: 'CEO, NXT Evolution',
 			photo: '/testimonials/soumeya.jpeg',
 			quote:
-				"Working with Fatma is honestly incredible. She brings so much to the table: depth of knowledge, sharp insight, creative thinking, and a kind of intuitive leadership that's rare to find. Her facilitation skills are out of this world."
+				"Working with Fatma is honestly incredible. She brings so much to the table: depth of knowledge, sharp insight, creative thinking, and a kind of intuitive leadership that's rare to find. There's something about the way she works that feels both grounded and elevated. I've learned so much just by being in the room with her."
 		},
 		{
 			name: 'Meredith Haberfeld',
-			role: 'Founder CEO, Think Human',
+			role: 'Founder CEO, ThinkHuman',
 			photo: '/testimonials/meredith-haberfeld.webp',
 			quote:
 				'Fatma has given so much to ThinkHuman over these past 7 years, with integrity, wisdom, and a heart that sees the sacred in every moment. She builds deep relationships and brings fierce creativity and devotion to everything she touches.'
+		}
+	];
+
+	// Shorter words from collaborators. Add new ones here.
+	const voices = [
+		{
+			name: 'Teila',
+			role: 'Team collaborator',
+			quote:
+				"Thanks for bringing so much heart, authenticity, directness, emotion, and candor to everything that you do. These brilliant things have impacted how I show up in other areas of life."
+		},
+		{
+			name: 'Hakemia',
+			role: 'ThinkHuman',
+			quote:
+				'Your presence has been a guiding light, rooted in justice, belonging, and quiet strength. Thank you for creating space, opening doors, and walking boldly in your divine power. Your impact is lasting.'
+		},
+		{
+			name: 'Pam',
+			role: 'Peer facilitator',
+			quote: 'Thank you for always being so genuine and creating space for connection and intentionality in everything you do.'
+		},
+		{
+			name: 'Lauren',
+			role: 'Collaborator',
+			quote:
+				'You are a light in this world that brightens the moment for everyone who has the fortune to experience it. Keep living in your truth and bringing all that you are to everything you pursue.'
+		},
+		{
+			name: 'Mariya',
+			role: 'Co-creator',
+			quote:
+				"You've grown so much professionally, as a friend, as a sister, and most importantly as a human. Thank you for allowing me to be a part of your journey."
+		},
+		{
+			name: 'LaToya',
+			role: 'Collaborator',
+			quote:
+				"I never forgot the first day I met you. So bright, so brilliant, and such an amazing human. There are not too many people I've met who feel like family."
+		},
+		{
+			name: 'Shawntay',
+			role: 'Co-creator',
+			quote: 'You bring such a beautiful energy: spiritual, creative, and so genuine. Thank you for making all of our lives better.'
+		},
+		{
+			name: 'Participant',
+			role: 'Awaken Your Inner Sea retreat',
+			quote:
+				'In the midst of all the world\'s chaos, this retreat felt like a much-needed oasis. Thank you for guiding me deeper into self-discovery, universal alignment, and a sense of profound community.'
 		}
 	];
 
@@ -116,7 +166,7 @@
 	<title>Coaching for Women Leaders - Coon</title>
 	<meta
 		name="description"
-		content="Coaching for women shaped by cultures of collective care, building and leading in an individualistic world. Relational, systemic and embodied, with Fatma Ghedira."
+		content="Coaching for women who build and lead: founders, executives and community builders. Relational, systemic and embodied, with Fatma Ghedira."
 	/>
 </svelte:head>
 
@@ -125,18 +175,16 @@
 	<div class="container mx-auto px-4 md:px-6">
 		<div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
 			<div class="lg:col-span-3">
-				<p class="text-sm text-water font-semibold mb-4 uppercase tracking-wider">Coaching for women</p>
-				<h1 class="text-4xl md:text-5xl font-bold mb-8 text-foreground leading-tight">
-					For women shaped by cultures of collective care, building and leading in an individualistic world.
-				</h1>
+				<p class="text-sm text-water font-semibold mb-4 uppercase tracking-wider">Coaching for women who build and lead</p>
+				<h1 class="text-4xl md:text-5xl font-bold mb-8 text-foreground leading-tight">Leadership is never just individual.</h1>
 				<p class="text-lg text-foreground mb-4 leading-relaxed">
-					I am one of them. We grew up knowing who in the family is not doing well, who needs a call, whose house needs
-					hands this week. We carry all of that into the companies we build and the teams we lead, and we lead inside a
-					global system that was built on a very different logic.
+					You lead a company, a team, a community or a family, and you carry far more than your job description: the
+					people who rely on you, the ones who are not doing well, the expectations you grew up with, and the ones you are
+					trying to change.
 				</p>
 				<p class="text-lg text-muted-foreground mb-8 leading-relaxed">
 					My coaching is a space to look at all of it together: you, the relationships you hold, and the systems around
-					you.
+					you. So you can lead, build and use your power on your own terms.
 				</p>
 				<div class="flex flex-wrap gap-4">
 					<Button variant="default" size="lg" asChild>
@@ -162,10 +210,10 @@
 <section class="py-32 bg-card">
 	<div class="container mx-auto px-4 md:px-6">
 		<div class="max-w-3xl mx-auto text-center mb-16">
-			<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">What I see in my work</h2>
+			<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">What women bring to me</h2>
 			<p class="text-lg text-muted-foreground leading-relaxed">
-				With women founders and CEOs, and especially women leading family businesses, the same things keep coming up.
-				If you recognise yourself in some of them, you are in the right place.
+				Nobody arrives saying "I want to work on my relational integrity." They arrive with something like this. If you
+				recognise yourself in some of them, you are in the right place.
 			</p>
 		</div>
 		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -187,9 +235,20 @@
 <section class="py-32 bg-background">
 	<div class="container mx-auto px-4 md:px-6">
 		<div class="max-w-3xl mx-auto">
-			<h2 class="text-3xl md:text-4xl font-bold mb-8 text-foreground">This is not about which culture is better</h2>
+			<h2 class="text-3xl md:text-4xl font-bold mb-8 text-foreground">Who I work with</h2>
 			<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
-				The cultures many of us come from hold deep solidarity. People show up for each other, we belong somewhere, and
+				Women who are building, leading or shaping the worlds around them: founders, executives, women leading family
+				businesses, community builders. Women whose decisions reach far beyond their own lives.
+			</p>
+			<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
+				Many of them, like me, come from African, Asian, Latin American and Middle Eastern cultures, or grew up between
+				them. We grew up knowing who in the family is not doing well, who needs a call, whose house needs hands this
+				week. We act as systems of care for our families, our friends and our communities, and we carry that into the
+				companies we build and the teams we lead, inside a global system built on a very different logic. That is a lot
+				of invisible work, and it is rarely named.
+			</p>
+			<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
+				This is not about which culture is better. The cultures many of us come from hold deep solidarity. People show up for each other, we belong somewhere, and
 				we feel responsible for more than ourselves. They also come with a lack of boundaries, obligations that are hard
 				to refuse, and a lot of emotional retaliation when you step out of the role you were given. And the
 				individualistic world has its own costs: isolation, transactional relationships, and care that nobody sees.
@@ -382,22 +441,29 @@
 <section class="py-32 bg-card">
 	<div class="container mx-auto px-4 md:px-6">
 		<h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-foreground">In their words</h2>
-		<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-			{#each testimonials as t}
+		<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+			{#each featured as t}
 				<Card class="p-6">
 					<div class="flex items-center gap-4 mb-4">
-						{#if t.photo}
-							<img src={t.photo} alt={t.name} class="w-16 h-16 rounded-full object-cover" />
-						{/if}
+						<img src={t.photo} alt={t.name} class="w-16 h-16 rounded-full object-cover" />
 						<div>
 							<p class="font-semibold text-foreground">{t.name}</p>
 							<p class="text-sm text-muted-foreground">{t.role}</p>
 						</div>
 					</div>
 					<CardContent class="p-0">
-						<p class="text-muted-foreground italic">"{t.quote}"</p>
+						<p class="text-muted-foreground italic leading-relaxed">"{t.quote}"</p>
 					</CardContent>
 				</Card>
+			{/each}
+		</div>
+		<div class="columns-1 md:columns-2 lg:columns-4 gap-6">
+			{#each voices as v}
+				<div class="break-inside-avoid mb-6 rounded-lg bg-background p-6 border border-border">
+					<p class="text-muted-foreground italic mb-4 leading-relaxed">"{v.quote}"</p>
+					<p class="text-sm font-semibold text-foreground">{v.name}</p>
+					<p class="text-xs text-muted-foreground">{v.role}</p>
+				</div>
 			{/each}
 		</div>
 		<p class="text-center text-muted-foreground mt-16 max-w-3xl mx-auto leading-relaxed">
