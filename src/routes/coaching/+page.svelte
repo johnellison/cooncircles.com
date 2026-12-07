@@ -63,6 +63,24 @@
 		}
 	];
 
+	const process = [
+		{
+			title: 'A chemistry call',
+			detail: 'Free · 30 to 45 minutes',
+			body: 'We feel into the chemistry between us, and start talking about what you want from coaching: your intentions, and what you are carrying right now.'
+		},
+		{
+			title: 'We choose the rhythm',
+			detail: 'Weekly or every two weeks',
+			body: 'If it feels right for both of us, we agree on your coaching intentions and the cadence that fits your life and what you are working on.'
+		},
+		{
+			title: 'Six months together',
+			detail: 'My preferred length',
+			body: 'Six months gives the work time to go deep and to show up in your life, your relationships and your business, not just in our sessions.'
+		}
+	];
+
 	// Featured testimonials, with photos in /static/testimonials/.
 	const featured = [
 		{
@@ -188,7 +206,7 @@
 				</p>
 				<div class="flex flex-wrap gap-4">
 					<Button variant="default" size="lg" asChild>
-						<a href={bookingUrl} target="_blank" rel="noopener">Book a discovery call</a>
+						<a href={bookingUrl} target="_blank" rel="noopener">Book a chemistry call</a>
 					</Button>
 					<Button variant="outline" size="lg" asChild>
 						<a href="#how">How we work</a>
@@ -395,45 +413,35 @@
 	</div>
 </section>
 
-<!-- Format -->
+<!-- Process -->
 <section class="py-32 bg-background">
 	<div class="container mx-auto px-4 md:px-6">
-		<h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-foreground">The shape of our work</h2>
-		<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
-			<Card class="p-8 md:p-10 border-2 border-earth-primary">
-				<CardContent class="p-0">
-					<p class="text-sm text-water font-semibold mb-2 uppercase tracking-wider">Recommended</p>
-					<h3 class="text-2xl font-bold mb-4 text-foreground">Six-month partnership</h3>
-					<p class="text-muted-foreground mb-6 leading-relaxed">
-						Patterns, relationships and structures take time to surface and to change. Six months gives them that time.
-					</p>
-					<ul class="space-y-2 text-muted-foreground">
-						<li>• Sessions every week or every other week</li>
-						<li>• In person in Bali, or online wherever you are</li>
-						<li>• A written reflection after every session</li>
-						<li>• One practice to carry between sessions</li>
-					</ul>
-				</CardContent>
-			</Card>
-			<Card class="p-8 md:p-10">
-				<CardContent class="p-0">
-					<p class="text-sm text-water font-semibold mb-2 uppercase tracking-wider">Focused</p>
-					<h3 class="text-2xl font-bold mb-4 text-foreground">Three-month partnership</h3>
-					<p class="text-muted-foreground mb-6 leading-relaxed">
-						For one defined challenge or transition, when you want to start somewhere concrete.
-					</p>
-					<ul class="space-y-2 text-muted-foreground">
-						<li>• Sessions every week or every other week</li>
-						<li>• In person in Bali, or online</li>
-						<li>• A written reflection after every session</li>
-						<li>• A review together at the end</li>
-					</ul>
-				</CardContent>
-			</Card>
-		</div>
-		<p class="text-center text-muted-foreground mt-12">
-			We begin with a free discovery call, to see if we are the right fit.
+		<h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-foreground">How we begin</h2>
+		<p class="text-lg text-muted-foreground text-center mb-16 max-w-2xl mx-auto">
+			Patterns, relationships and structures take time to surface and to change. This is the rhythm I have found works.
 		</p>
+		<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+			{#each process as step, i}
+				<AnimateOnScroll delay={i * 0.15}>
+					<Card class="p-8 h-full {i === 2 ? 'border-2 border-earth-primary' : ''}">
+						<CardContent class="p-0">
+							<p class="text-5xl font-heading font-bold text-earth-primary/40 mb-4">{i + 1}</p>
+							<h3 class="text-2xl font-bold mb-2 text-foreground">{step.title}</h3>
+							<p class="text-sm text-water font-semibold uppercase tracking-wider mb-4">{step.detail}</p>
+							<p class="text-muted-foreground leading-relaxed">{step.body}</p>
+						</CardContent>
+					</Card>
+				</AnimateOnScroll>
+			{/each}
+		</div>
+		<p class="text-center text-muted-foreground mt-12 max-w-2xl mx-auto">
+			Sessions in person in Bali, or online wherever you are. A written reflection after every session.
+		</p>
+		<div class="flex justify-center mt-10">
+			<Button variant="default" size="lg" asChild>
+				<a href={bookingUrl} target="_blank" rel="noopener">Book a chemistry call</a>
+			</Button>
+		</div>
 	</div>
 </section>
 
@@ -535,11 +543,11 @@
 	<div class="container mx-auto px-4 md:px-6 text-center max-w-3xl">
 		<h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">If you recognised yourself here, let's talk.</h2>
 		<p class="text-lg text-white/80 mb-10 leading-relaxed">
-			A thirty-minute call, no preparation needed. We will see what you are carrying and whether this is the right space
-			for it.
+			A free chemistry call of 30 to 45 minutes, no preparation needed. We will see what you are carrying and whether
+			this is the right space for it.
 		</p>
 		<Button variant="secondary" size="lg" asChild>
-			<a href={bookingUrl} target="_blank" rel="noopener">Book a discovery call</a>
+			<a href={bookingUrl} target="_blank" rel="noopener">Book a chemistry call</a>
 		</Button>
 	</div>
 </section>
