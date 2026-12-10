@@ -623,11 +623,12 @@
 
 <!-- Photo strip -->
 <section class="py-16 bg-background overflow-hidden">
-	<div class="flex justify-center items-center gap-6 px-4">
-		<img src="/coaching/yellow.jpg" alt="Fatma in a yellow and red striped dress" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[-4deg] object-cover aspect-[2/3]" />
-		<img src="/coaching/women-walking.jpg" alt="Fatma walking arm in arm with two women" class="photo-grade w-44 md:w-64 rounded-lg shadow-lg rotate-[2deg] object-cover aspect-[2/3] hidden sm:block" />
-		<img src="/coaching/garden-full.jpg" alt="Fatma standing in front of a wall of bougainvillea" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[-2deg] object-cover aspect-[2/3]" />
-		<img src="/coaching/cats.jpg" alt="Fatma crouching in a courtyard with two cats" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[3deg] object-cover aspect-[2/3] hidden md:block" />
+	<div class="flex justify-center items-center gap-5 px-4">
+		<img src="/coaching/yellow.jpg" alt="Fatma in a yellow and red striped dress" class="photo-grade w-40 md:w-48 rounded-lg shadow-lg rotate-[-4deg] object-cover aspect-[2/3]" />
+		<img src="/coaching/women-walking.jpg" alt="Fatma walking arm in arm with two women" class="photo-grade w-44 md:w-56 rounded-lg shadow-lg rotate-[2deg] object-cover aspect-[2/3] hidden sm:block" />
+		<img src="/coaching/garden-full.jpg" alt="Fatma standing in front of a wall of bougainvillea" class="photo-grade w-40 md:w-48 rounded-lg shadow-lg rotate-[-2deg] object-cover aspect-[2/3]" />
+		<img src="/coaching/yellow-plants.jpg" alt="Fatma in sunglasses carrying two plant pots" class="photo-grade w-48 rounded-lg shadow-lg rotate-[2deg] object-cover aspect-[2/3] hidden lg:block" />
+		<img src="/coaching/cats.jpg" alt="Fatma crouching in a courtyard with two cats" class="photo-grade w-40 md:w-48 rounded-lg shadow-lg rotate-[-3deg] object-cover aspect-[2/3] hidden md:block" />
 	</div>
 </section>
 
