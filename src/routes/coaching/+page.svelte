@@ -52,10 +52,10 @@
 
 	// The ecosystem she builds around herself, so she is not carrying it alone.
 	const ecosystem = [
-		{ label: 'Relationships', body: 'People you can rely on, and who can tell you the truth.', color: 'bg-fire', x: 70, y: 60 },
-		{ label: 'Processes', body: 'Ways of working that run without you in every room.', color: 'bg-water', x: 330, y: 60 },
-		{ label: 'Communication', body: 'Clear agreements, so nothing important lives only in your head.', color: 'bg-air', x: 70, y: 260 },
-		{ label: 'Skills', body: "Yours and your team's, growing so the weight can be shared.", color: 'bg-spirit', x: 330, y: 260 }
+		{ label: 'Relationships', body: 'People who support you, and who can also challenge you.', color: 'bg-fire', x: 70, y: 60 },
+		{ label: 'Processes', body: 'So decisions and responsibility are shared, not all waiting for you.', color: 'bg-water', x: 330, y: 60 },
+		{ label: 'Communication', body: 'So people can disagree with you, safely, and still feel they belong.', color: 'bg-air', x: 70, y: 260 },
+		{ label: 'Skills', body: "Yours and your team's, so together you can do the hard things.", color: 'bg-spirit', x: 330, y: 260 }
 	];
 
 	// Organisational development, alongside the coaching.
@@ -269,8 +269,7 @@
 					description.
 				</p>
 				<p class="text-lg text-white/75 mb-10 leading-relaxed">
-					My work is a space for all of it: you, the people around you, and the ecosystem you are building so you no
-					longer carry it alone.
+					My work is a space for all of it: you, the people around you, and the ecosystem you need to thrive.
 				</p>
 				<div class="flex flex-wrap gap-4">
 					<Button variant="secondary" size="lg" asChild>
@@ -344,8 +343,8 @@
 </section>
 
 {@render invite(
-	"You don't have to keep carrying it all on your own.",
-	'The sooner we begin, the sooner something can start to shift.',
+	'Come with me through this journey.',
+	'The time is now to embody the new you.',
 	'Start now',
 	'bg-water'
 )}
@@ -357,14 +356,14 @@
 		<div class="flex flex-wrap items-center justify-center gap-4 mb-10 text-center">
 			<span class="rounded-full bg-white px-5 py-2 text-muted-foreground line-through decoration-fire/70 decoration-2">"Everything is on me"</span>
 			<span class="text-2xl text-fire font-heading">→</span>
-			<span class="rounded-full bg-earth-primary text-white px-5 py-2 font-semibold">"I have an ecosystem that holds me"</span>
+			<span class="rounded-full bg-earth-primary text-white px-5 py-2 font-semibold">"I feel supported in the long run"</span>
 		</div>
 		<div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center max-w-6xl mx-auto">
 			<div>
-				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">From carrying it all, to an ecosystem that holds you</h2>
+				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">From "everything is on me" to an ecosystem that supports you</h2>
 				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
-					Burnout is not only about working too much. It is what happens when everything depends on you. So the work is not
-					to make you stronger, so you can carry more. It is to build what carries it with you.
+					"I'm burning out. Everything is on me." This is where so many women leaders are when they come to me. To be able to
+					thrive, you need to create an ecosystem around you. Then the question becomes:
 				</p>
 				<p class="text-xl font-heading text-foreground mb-8 leading-relaxed border-l-4 border-fire pl-5">
 					How do I create an ecosystem of relationships, process, communication and skills that can help me feel supported
@@ -473,10 +472,10 @@
 			</div>
 			<div class="order-1 lg:order-2">
 				<p class="text-sm text-water font-semibold mb-4 uppercase tracking-wider">Coaching and organisational development</p>
-				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">When it's time, I work on the organisation with you</h2>
+				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">I also do organisational development</h2>
 				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
-					Sometimes the change you make in our sessions needs a home in the business. As an organisational psychologist,
-					I work alongside you on the ecosystem itself:
+					As part of my coaching and consultancy, I work with you on the business itself. Your ecosystem is not only the
+					people around you. It is also your processes, how you communicate, and the skills of your team:
 				</p>
 				<ul class="space-y-3 mb-8">
 					{#each odWork as item, i}
@@ -486,15 +485,14 @@
 						</li>
 					{/each}
 				</ul>
-				<p class="text-muted-foreground leading-relaxed">You grow, and what you have built grows with you.</p>
 			</div>
 		</div>
 	</div>
 </section>
 
 {@render invite(
-	"Let's build what holds you.",
-	'Coaching for you, and support for your organisation when it needs it.',
+	"Let's create the ecosystem you need to thrive.",
+	'Coaching for you, and organisational development for your business.',
 	'Book a chemistry call',
 	'bg-fire'
 )}
@@ -512,8 +510,9 @@
 					making incredible change.
 				</p>
 				<p class="text-lg text-white/85 mb-6 leading-relaxed">
-					When one leader builds a healthy ecosystem around her, it doesn't stay inside her company. It ripples into her
-					family, her team, her community, and further than she will ever see.
+					It starts with you, and then your family and friends. That is how we are brought into the world, and where we
+					learn how to relate. From there, the ecosystem you create ripples into your team, your company, your community
+					and the world.
 				</p>
 				<p class="text-lg text-white/85 mb-6 leading-relaxed">
 					We are in the process of imagining and dreaming the kind of world we want to live in. Women touch many circles
@@ -567,14 +566,14 @@
 
 		<div class="max-w-3xl mx-auto mb-20 rounded-3xl bg-white p-8 md:p-10 shadow-sm text-center">
 			<p class="text-xl md:text-2xl font-heading text-foreground leading-relaxed mb-4">
-				There is a moment when the cocoon stops protecting you and starts holding you back. Birth is the same: when it is
-				time, it is time.
+				There is a time to stay in the cocoon, and a time to come out. Like a birth: when it is time, it is time.
 			</p>
 			<p class="text-lg text-muted-foreground leading-relaxed mb-8">
-				I walk with you like a doula, so the new version of you can come through. Life is moving now, and so can you.
+				I act like a doula. I help you birth the new version of yourself. Life is moving now, and we do the work by
+				allowing the process of creation.
 			</p>
 			<Button variant="default" size="lg" asChild>
-				<a href={bookingUrl} target="_blank" rel="noopener">I'm ready to begin</a>
+				<a href={bookingUrl} target="_blank" rel="noopener">I'm ready</a>
 			</Button>
 		</div>
 
@@ -744,12 +743,11 @@
 	<Butterfly class="top-1/2 right-[40%]" color="#f8f2e8" size={14} duration={21} delay={6} />
 	<div class="container mx-auto px-4 md:px-6 text-center max-w-3xl relative z-10">
 		<AmazighSymbol name="yaz" color="#f8f2e8" size={44} class="mx-auto mb-6 opacity-80" />
-		<h2 class="text-3xl md:text-5xl font-bold mb-6 text-white">The time is now. Come with me.</h2>
+		<h2 class="text-3xl md:text-5xl font-bold mb-6 text-white">The time is now to embody the new you.</h2>
 		<p class="text-lg md:text-xl text-white/90 mb-4 leading-relaxed">
-			If you recognised yourself here, you already know something is ready to change. Invest in yourself, and in the
-			ecosystem that will hold you.
+			Invest in yourself. Come with me through this journey. We're going to go there now.
 		</p>
-		<p class="text-white/80 mb-10">It starts with a free 30-minute chemistry call. No preparation needed.</p>
+		<p class="text-white/80 mb-10">We start with a free 30-minute chemistry call. No preparation needed.</p>
 		<Button variant="secondary" size="lg" asChild>
 			<a href={bookingUrl} target="_blank" rel="noopener">Book your chemistry call</a>
 		</Button>
