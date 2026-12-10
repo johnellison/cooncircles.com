@@ -50,6 +50,23 @@
 		{ text: 'You are not just running a business, you are building people.', color: 'bg-water' }
 	];
 
+	// The ecosystem she builds around herself, so she is not carrying it alone.
+	const ecosystem = [
+		{ label: 'Relationships', body: 'People you can rely on, and who can tell you the truth.', color: 'bg-fire', x: 70, y: 60 },
+		{ label: 'Processes', body: 'Ways of working that run without you in every room.', color: 'bg-water', x: 330, y: 60 },
+		{ label: 'Communication', body: 'Clear agreements, so nothing important lives only in your head.', color: 'bg-air', x: 70, y: 260 },
+		{ label: 'Skills', body: "Yours and your team's, growing so the weight can be shared.", color: 'bg-spirit', x: 330, y: 260 }
+	];
+
+	// Organisational development, alongside the coaching.
+	const odWork = [
+		'Role descriptions, so everyone knows what is theirs',
+		'A leadership structure you can rely on',
+		'How decisions are made, shared and followed up',
+		'Coaching for your managers, so they can carry more',
+		'Team sessions when the relationships need repair'
+	];
+
 	const ingredients = [
 		{ label: 'How you relate', color: 'bg-fire' },
 		{ label: 'What you stand for', color: 'bg-air' },
@@ -132,9 +149,10 @@
 	];
 
 	const workPhotos = [
-		{ src: '/hero-workshop.jpg', alt: 'A women’s circle under a shaded terrace' },
-		{ src: '/service-speaking.jpg', alt: 'A gathering around a long table' },
-		{ src: '/service-coaching.jpg', alt: 'A group standing in a circle, talking' }
+		{ src: '/coaching/work/speaking-window.jpg', alt: 'Fatma speaking to a group in a New York office' },
+		{ src: '/coaching/work/panel-inclusive-leadership.jpg', alt: 'Fatma moderating a panel on inclusive leadership and organisational empathy' },
+		{ src: '/coaching/work/speaking-event.jpg', alt: 'Fatma at an evening event, holding up a vision collage' },
+		{ src: '/coaching/work/workshop-table.jpg', alt: 'A workshop around a long wooden table' }
 	];
 
 	// Featured testimonials, with photos in /static/testimonials/.
@@ -221,6 +239,21 @@
 	/>
 </svelte:head>
 
+{#snippet invite(line: string, sub: string, label: string, bg: string)}
+	<section class="relative overflow-hidden py-14 {bg} text-white">
+		<Butterfly class="top-4 right-[14%]" color="#f8f2e8" size={22} duration={16} />
+		<div class="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-6 max-w-5xl">
+			<div class="text-center md:text-left">
+				<p class="text-2xl md:text-3xl font-heading font-bold leading-snug">{line}</p>
+				<p class="text-white/85 mt-2">{sub}</p>
+			</div>
+			<Button variant="secondary" size="lg" asChild>
+				<a href={bookingUrl} target="_blank" rel="noopener" class="shrink-0">{label}</a>
+			</Button>
+		</div>
+	</section>
+{/snippet}
+
 <!-- Hero -->
 <section class="relative overflow-hidden py-28 bg-earth-primary text-white">
 	<Butterfly class="top-16 left-[8%]" color="#C49556" size={56} duration={22} />
@@ -229,18 +262,19 @@
 	<div class="container mx-auto px-4 md:px-6 relative z-10">
 		<div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
 			<div class="lg:col-span-3">
-				<p class="text-sm text-air font-semibold mb-4 uppercase tracking-wider">Coaching for women who build and lead</p>
+				<p class="text-sm text-air font-semibold mb-4 uppercase tracking-wider">Coaching and organisational development for women who build and lead</p>
 				<h1 class="text-4xl md:text-6xl font-bold mb-8 text-white leading-tight">Leadership starts with you. It lives in how you relate.</h1>
 				<p class="text-lg md:text-xl text-white/90 mb-4 leading-relaxed">
 					You lead a company, a team, a family business, a movement. And you carry so much more than your job
 					description.
 				</p>
 				<p class="text-lg text-white/75 mb-10 leading-relaxed">
-					My coaching is a space for all of it: you, the people around you, and the systems you are building.
+					My work is a space for all of it: you, the people around you, and the ecosystem you are building so you no
+					longer carry it alone.
 				</p>
 				<div class="flex flex-wrap gap-4">
 					<Button variant="secondary" size="lg" asChild>
-						<a href={bookingUrl} target="_blank" rel="noopener">Book a chemistry call</a>
+						<a href={bookingUrl} target="_blank" rel="noopener">Start with a chemistry call</a>
 					</Button>
 					<a href="#how" class="inline-flex items-center px-6 py-3 rounded-md border border-white/40 text-white hover:bg-white/10 transition-colors">
 						How we work together
@@ -249,7 +283,7 @@
 			</div>
 			<div class="lg:col-span-2 relative">
 				<div class="absolute -top-4 -left-4 w-full h-full rounded-lg bg-fire/70 rotate-[-3deg]"></div>
-				<img src="/coaching/garden-temp.jpg" alt="Fatma standing against a wall of bougainvillea" class="photo-grade relative rounded-lg shadow-2xl w-full max-w-md mx-auto object-cover aspect-[2/3]" />
+				<img src="/coaching/garden.jpg" alt="Fatma standing against a wall of bougainvillea" class="photo-grade relative rounded-lg shadow-2xl w-full max-w-md mx-auto object-cover aspect-[2/3]" />
 			</div>
 		</div>
 	</div>
@@ -309,6 +343,60 @@
 	</div>
 </section>
 
+{@render invite(
+	"You don't have to keep carrying it all on your own.",
+	'The sooner we begin, the sooner something can start to shift.',
+	'Start now',
+	'bg-water'
+)}
+
+<!-- From everything on me to an ecosystem -->
+<section class="relative overflow-hidden py-28 bg-cream">
+	<AmazighSymbol name="water" color="#6DAAC9" size={70} class="absolute left-4 top-10 opacity-30 hidden md:block" />
+	<div class="container mx-auto px-4 md:px-6">
+		<div class="flex flex-wrap items-center justify-center gap-4 mb-10 text-center">
+			<span class="rounded-full bg-white px-5 py-2 text-muted-foreground line-through decoration-fire/70 decoration-2">"Everything is on me"</span>
+			<span class="text-2xl text-fire font-heading">→</span>
+			<span class="rounded-full bg-earth-primary text-white px-5 py-2 font-semibold">"I have an ecosystem that holds me"</span>
+		</div>
+		<div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center max-w-6xl mx-auto">
+			<div>
+				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">From carrying it all, to an ecosystem that holds you</h2>
+				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
+					Burnout is not only about working too much. It is what happens when everything depends on you. So the work is not
+					to make you stronger, so you can carry more. It is to build what carries it with you.
+				</p>
+				<p class="text-xl font-heading text-foreground mb-8 leading-relaxed border-l-4 border-fire pl-5">
+					How do I create an ecosystem of relationships, process, communication and skills that can help me feel supported
+					in the long run?
+				</p>
+				<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+					{#each ecosystem as e}
+						<div class="rounded-xl bg-white p-5 shadow-sm">
+							<p class="flex items-center gap-2 font-bold text-foreground mb-1"><span class="w-3 h-3 rounded-full {e.color}"></span>{e.label}</p>
+							<p class="text-sm text-muted-foreground leading-relaxed">{e.body}</p>
+						</div>
+					{/each}
+				</div>
+			</div>
+			<div aria-hidden="true">
+				<svg viewBox="0 0 400 320" class="w-full h-auto">
+					<path d="M70 60 L330 60 L330 260 L70 260 Z" fill="none" stroke="#675032" stroke-width="1.4" stroke-dasharray="5 6" opacity="0.35" />
+					{#each ecosystem as e}
+						<path d="M200 160 L{e.x} {e.y}" stroke="#675032" stroke-width="2" opacity="0.4" class="eco-line" />
+					{/each}
+					{#each ecosystem as e, i}
+						<circle cx={e.x} cy={e.y} r="52" fill={['#BE5E4F', '#6DAAC9', '#C49556', '#765E85'][i]} />
+						<text x={e.x} y={e.y + 4} text-anchor="middle" fill="#ffffff" font-size={e.label.length > 10 ? 11 : 13} font-weight="700">{e.label}</text>
+					{/each}
+					<circle cx="200" cy="160" r="40" fill="#f8f2e8" stroke="#675032" stroke-width="2" />
+					<text x="200" y="166" text-anchor="middle" fill="#675032" font-size="18" font-weight="700">You</text>
+				</svg>
+			</div>
+		</div>
+	</div>
+</section>
+
 <AmazighDivider class="py-12 bg-background" color="#BE5E4F" symbol="yaz" pattern="diamonds" />
 
 <!-- Business -->
@@ -316,6 +404,7 @@
 	<div class="container mx-auto px-4 md:px-6">
 		<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
 			<div>
+				<p class="text-sm text-fire font-semibold mb-4 uppercase tracking-wider">Relational leadership</p>
 				<h2 class="text-3xl md:text-4xl font-bold mb-8 text-foreground">How you relate becomes how your business runs</h2>
 				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
 					Your business is built on how you relate. Who you hire, and why. Who you decide to invest in as a leader, and
@@ -353,7 +442,8 @@
 							<p class="text-xl font-bold text-foreground leading-snug">She leads her family's business</p>
 							<div class="flex flex-wrap gap-2 mt-2">
 								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">Family business</span>
-								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">One year of coaching</span>
+								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">Coaching + organisational development</span>
+								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">One year</span>
 							</div>
 						</div>
 					</div>
@@ -362,6 +452,7 @@
 						<ul class="space-y-4 text-muted-foreground leading-relaxed">
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She set clear boundaries with family members on the team, and said no to the "urgent" meeting that was not urgent.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She stopped stepping in herself every time a team failed to organise, and handed it back to her managers.</span></li>
+							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>We wrote clear role descriptions for the leadership, so everyone knew what was theirs to carry.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She built a leadership group she can actually rely on.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She chose a new role for herself, and opened the next chapter of the business.</span></li>
 						</ul>
@@ -371,6 +462,42 @@
 		</div>
 	</div>
 </section>
+
+<!-- Organisational development -->
+<section class="relative overflow-hidden py-24 bg-sage/40">
+	<div class="container mx-auto px-4 md:px-6">
+		<div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center max-w-6xl mx-auto">
+			<div class="relative order-2 lg:order-1">
+				<div class="absolute -top-4 -left-4 w-full h-full rounded-2xl bg-water/50 rotate-[-2deg]"></div>
+				<img src="/coaching/work/workshop-circle.jpg" alt="Fatma laughing with a team standing in a circle" class="photo-grade relative rounded-2xl shadow-xl w-full object-cover aspect-[3/2]" />
+			</div>
+			<div class="order-1 lg:order-2">
+				<p class="text-sm text-water font-semibold mb-4 uppercase tracking-wider">Coaching and organisational development</p>
+				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">When it's time, I work on the organisation with you</h2>
+				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
+					Sometimes the change you make in our sessions needs a home in the business. As an organisational psychologist,
+					I work alongside you on the ecosystem itself:
+				</p>
+				<ul class="space-y-3 mb-8">
+					{#each odWork as item, i}
+						<li class="flex items-start gap-3 text-foreground">
+							<AmazighSymbol name="eye" color={['#BE5E4F', '#6DAAC9', '#C49556', '#765E85', '#675032'][i]} size={22} class="shrink-0 mt-0.5" />
+							<span>{item}</span>
+						</li>
+					{/each}
+				</ul>
+				<p class="text-muted-foreground leading-relaxed">You grow, and what you have built grows with you.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+{@render invite(
+	"Let's build what holds you.",
+	'Coaching for you, and support for your organisation when it needs it.',
+	'Book a chemistry call',
+	'bg-fire'
+)}
 
 <!-- One leader at a time -->
 <section class="relative overflow-hidden py-28 bg-spirit text-white">
@@ -382,7 +509,11 @@
 				<h2 class="text-4xl md:text-5xl font-bold mb-8 text-white">The world can change one leader at a time.</h2>
 				<p class="text-lg text-white/85 mb-6 leading-relaxed">
 					I see it right now. Leaders who have integrity with their values and are committed to doing good work are
-					making incredible change. One person starts something, and it ripples across many spaces.
+					making incredible change.
+				</p>
+				<p class="text-lg text-white/85 mb-6 leading-relaxed">
+					When one leader builds a healthy ecosystem around her, it doesn't stay inside her company. It ripples into her
+					family, her team, her community, and further than she will ever see.
 				</p>
 				<p class="text-lg text-white/85 mb-6 leading-relaxed">
 					We are in the process of imagining and dreaming the kind of world we want to live in. Women touch many circles
@@ -392,6 +523,11 @@
 				<p class="text-xl text-white font-heading leading-relaxed">
 					I believe that in this next era, women wielding their power and authority for good will change the world.
 				</p>
+				<div class="mt-8">
+					<Button variant="secondary" size="lg" asChild>
+						<a href={bookingUrl} target="_blank" rel="noopener">Start with you</a>
+					</Button>
+				</div>
 			</div>
 			<div class="lg:col-span-2">
 				<Ripple class="max-w-md mx-auto" />
@@ -414,7 +550,7 @@
 				<span class="text-3xl font-heading text-white/70">=</span>
 				<div class="relative w-48 h-28 flex items-end justify-center">
 					<div class="absolute bottom-0 w-48 h-24 rounded-b-full bg-cream shadow-lg"></div>
-					<span class="relative pb-6 font-heading font-bold text-xl text-spirit text-center leading-tight px-6">the culture you create</span>
+					<span class="relative pb-6 font-heading font-bold text-xl text-spirit text-center leading-tight px-6">the ecosystem you create</span>
 				</div>
 			</div>
 		</div>
@@ -427,7 +563,20 @@
 		<h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-foreground">How we work together</h2>
 		<p class="text-lg text-muted-foreground text-center mb-10 max-w-2xl mx-auto">Usually six months. This is what it looks like.</p>
 
-		<Metamorphosis class="max-w-3xl mx-auto mb-16" labels={['Where you begin', 'Three months', 'Six months']} />
+		<Metamorphosis class="max-w-3xl mx-auto mb-10" labels={['Where you begin', 'Three months', 'Six months']} />
+
+		<div class="max-w-3xl mx-auto mb-20 rounded-3xl bg-white p-8 md:p-10 shadow-sm text-center">
+			<p class="text-xl md:text-2xl font-heading text-foreground leading-relaxed mb-4">
+				There is a moment when the cocoon stops protecting you and starts holding you back. Birth is the same: when it is
+				time, it is time.
+			</p>
+			<p class="text-lg text-muted-foreground leading-relaxed mb-8">
+				I walk with you like a doula, so the new version of you can come through. Life is moving now, and so can you.
+			</p>
+			<Button variant="default" size="lg" asChild>
+				<a href={bookingUrl} target="_blank" rel="noopener">I'm ready to begin</a>
+			</Button>
+		</div>
 
 		<div class="relative max-w-6xl mx-auto">
 			<div class="hidden lg:block absolute top-6 left-[8%] right-[8%] h-1 rounded-full bg-gradient-to-r from-water via-spirit to-fire opacity-40"></div>
@@ -477,8 +626,8 @@
 	<div class="flex justify-center items-center gap-6 px-4">
 		<img src="/coaching/yellow-temp.jpg" alt="Fatma in a yellow and red striped dress" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[-4deg] object-cover aspect-[2/3]" />
 		<img src="/coaching/women-walking-temp.jpg" alt="Fatma walking arm in arm with two women" class="photo-grade w-44 md:w-64 rounded-lg shadow-lg rotate-[2deg] object-cover aspect-[2/3] hidden sm:block" />
-		<img src="/coaching/stairs-temp.jpg" alt="Fatma sitting on white stairs" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[-2deg] object-cover aspect-[2/3]" />
-		<img src="/coaching/street-temp.jpg" alt="Fatma and two women laughing in the street" class="photo-grade w-56 md:w-80 rounded-lg shadow-lg rotate-[3deg] object-cover aspect-[3/2] hidden md:block" />
+		<img src="/coaching/garden-full.jpg" alt="Fatma standing in front of a wall of bougainvillea" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[-2deg] object-cover aspect-[2/3]" />
+		<img src="/coaching/cats.jpg" alt="Fatma crouching in a courtyard with two cats" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[3deg] object-cover aspect-[2/3] hidden md:block" />
 	</div>
 </section>
 
@@ -506,12 +655,12 @@
 					coached leaders and teams with ThinkHuman.
 				</p>
 				<p class="text-lg text-muted-foreground mb-8 leading-relaxed">
-					Today I live in Bali with my family. I coach women leaders, I facilitate retreats and gatherings, and I am
-					researching one question: do our values travel with us as we move between the systems we belong to?
+					Today I live in Bali with my family. I coach women leaders, I support their organisations, I facilitate
+					retreats and gatherings, and I am researching one question: do our values travel with us as we move between the systems we belong to?
 				</p>
-				<div class="grid grid-cols-3 gap-4 mb-8">
+				<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
 					{#each workPhotos as p, i}
-						<img src={p.src} alt={p.alt} class="photo-grade rounded-xl shadow-md w-full object-cover aspect-square {['rotate-[-2deg]', 'rotate-[1deg]', 'rotate-[-1deg]'][i]}" />
+						<img src={p.src} alt={p.alt} class="photo-grade rounded-xl shadow-md w-full object-cover aspect-square {['rotate-[-2deg]', 'rotate-[1deg]', 'rotate-[-1deg]', 'rotate-[2deg]'][i]}" />
 					{/each}
 				</div>
 				<a href="/about" class="text-earth-primary font-semibold hover:underline">Read my story →</a>
@@ -594,10 +743,14 @@
 	<Butterfly class="top-1/2 right-[40%]" color="#f8f2e8" size={14} duration={21} delay={6} />
 	<div class="container mx-auto px-4 md:px-6 text-center max-w-3xl relative z-10">
 		<AmazighSymbol name="yaz" color="#f8f2e8" size={44} class="mx-auto mb-6 opacity-80" />
-		<h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">If you recognised yourself here, let's talk.</h2>
-		<p class="text-lg text-white/90 mb-10 leading-relaxed">A free chemistry call of 30 minutes. No preparation needed.</p>
+		<h2 class="text-3xl md:text-5xl font-bold mb-6 text-white">The time is now. Come with me.</h2>
+		<p class="text-lg md:text-xl text-white/90 mb-4 leading-relaxed">
+			If you recognised yourself here, you already know something is ready to change. Invest in yourself, and in the
+			ecosystem that will hold you.
+		</p>
+		<p class="text-white/80 mb-10">It starts with a free 30-minute chemistry call. No preparation needed.</p>
 		<Button variant="secondary" size="lg" asChild>
-			<a href={bookingUrl} target="_blank" rel="noopener">Book a chemistry call</a>
+			<a href={bookingUrl} target="_blank" rel="noopener">Book your chemistry call</a>
 		</Button>
 	</div>
 </section>
