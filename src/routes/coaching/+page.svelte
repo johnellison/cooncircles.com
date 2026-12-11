@@ -7,6 +7,7 @@
 	import AmazighSymbol from '$lib/components/AmazighSymbol.svelte';
 	import Metamorphosis from '$lib/components/Metamorphosis.svelte';
 	import Ripple from '$lib/components/Ripple.svelte';
+	import DreamWeb from '$lib/components/DreamWeb.svelte';
 
 	const bookingUrl = 'https://calendly.com/fatma-ghedira/30min';
 
@@ -65,12 +66,6 @@
 		'How decisions are made, shared and followed up',
 		'Coaching for your managers, so they can carry more',
 		'Team sessions when the relationships need repair'
-	];
-
-	const ingredients = [
-		{ label: 'How you relate', color: 'bg-fire' },
-		{ label: 'What you stand for', color: 'bg-air' },
-		{ label: 'What you build', color: 'bg-water' }
 	];
 
 	const journey = [
@@ -263,7 +258,7 @@
 		<div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
 			<div class="lg:col-span-3">
 				<p class="text-sm text-air font-semibold mb-4 uppercase tracking-wider">Coaching and organisational development for women who build and lead</p>
-				<h1 class="text-4xl md:text-6xl font-bold mb-8 text-white leading-tight">Leadership starts with you. It lives in how you relate.</h1>
+				<h1 class="text-4xl md:text-6xl font-bold mb-8 text-white leading-tight">Leadership starts with you. It lives in how you relate and what you create.</h1>
 				<p class="text-lg md:text-xl text-white/90 mb-4 leading-relaxed">
 					You lead a company, a team, a family business, a movement. And you carry so much more than your job
 					description.
@@ -438,9 +433,8 @@
 						</div>
 						<div>
 							<p class="text-xs text-fire font-semibold uppercase tracking-wider mb-1">Client story</p>
-							<p class="text-xl font-bold text-foreground leading-snug">She leads her family's business</p>
+							<p class="text-xl font-bold text-foreground leading-snug">A woman CEO leading a growing business</p>
 							<div class="flex flex-wrap gap-2 mt-2">
-								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">Family business</span>
 								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">Coaching + organisational development</span>
 								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">One year</span>
 							</div>
@@ -449,7 +443,7 @@
 					<div class="p-8 md:p-10">
 						<p class="text-sm text-muted-foreground font-semibold mb-4 uppercase tracking-wider">What changed for her</p>
 						<ul class="space-y-4 text-muted-foreground leading-relaxed">
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She set clear boundaries with family members on the team, and said no to the "urgent" meeting that was not urgent.</span></li>
+							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She set clear boundaries with the people closest to her on the team, and said no to the "urgent" meeting that was not urgent.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She stopped stepping in herself every time a team failed to organise, and handed it back to her managers.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>We wrote clear role descriptions for the leadership, so everyone knew what was theirs to carry.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She built a leadership group she can actually rely on.</span></li>
@@ -471,11 +465,12 @@
 				<img src="/coaching/work/workshop-circle.jpg" alt="Fatma laughing with a team standing in a circle" class="photo-grade relative rounded-2xl shadow-xl w-full object-cover aspect-[3/2]" />
 			</div>
 			<div class="order-1 lg:order-2">
-				<p class="text-sm text-water font-semibold mb-4 uppercase tracking-wider">Coaching and organisational development</p>
-				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">I also do organisational development</h2>
+				<p class="text-sm text-water font-semibold mb-4 uppercase tracking-wider">Organisational development</p>
+				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">The systems that hold your growth</h2>
 				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
-					As part of my coaching and consultancy, I work with you on the business itself. Your ecosystem is not only the
-					people around you. It is also your processes, how you communicate, and the skills of your team:
+					When you grow as a human and as a leader, the systems around you need to grow too. Otherwise everything comes
+					back to you. So alongside our coaching, we build the human systems that support you, your people and the
+					business:
 				</p>
 				<ul class="space-y-3 mb-8">
 					{#each odWork as item, i}
@@ -507,51 +502,42 @@
 				<h2 class="text-4xl md:text-5xl font-bold mb-8 text-white">The world can change one leader at a time.</h2>
 				<p class="text-lg text-white/85 mb-6 leading-relaxed">
 					I see it right now. Leaders who have integrity with their values and are committed to doing good work are
-					making incredible change.
+					making incredible change. Not alone. It is in the people they hire, and in the way they develop support around
+					them. That is how big things happen.
 				</p>
 				<p class="text-lg text-white/85 mb-6 leading-relaxed">
 					It starts with you, and then your family and friends. That is how we are brought into the world, and where we
 					learn how to relate. From there, the ecosystem you create ripples into your team, your company, your community
 					and the world.
 				</p>
-				<p class="text-lg text-white/85 mb-6 leading-relaxed">
-					We are in the process of imagining and dreaming the kind of world we want to live in. Women touch many circles
-					and many systems. We are the glue in our societies. We educate children. We bring the family, and the wider
-					family, together. We are there for our friends, for our community, for the people we work with.
-				</p>
-				<p class="text-xl text-white font-heading leading-relaxed">
-					I believe that in this next era, women wielding their power and authority for good will change the world.
-				</p>
-				<div class="mt-8">
-					<Button variant="secondary" size="lg" asChild>
-						<a href={bookingUrl} target="_blank" rel="noopener">Start with you</a>
-					</Button>
-				</div>
 			</div>
 			<div class="lg:col-span-2">
 				<Ripple class="max-w-md mx-auto" />
 			</div>
 		</div>
 
-		<!-- Ingredients: draft -->
-		<div class="mt-20 rounded-3xl bg-white/10 border border-white/20 p-8 md:p-10">
-			<div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6">
-				{#each ingredients as ing, i}
-					<div class="flex flex-col items-center">
-						<div class="w-28 h-28 rounded-full {ing.color} flex items-center justify-center text-center p-3 shadow-lg">
-							<span class="font-heading font-bold leading-tight">{ing.label}</span>
-						</div>
-					</div>
-					{#if i < ingredients.length - 1}
-						<span class="text-3xl font-heading text-white/70">+</span>
-					{/if}
-				{/each}
-				<span class="text-3xl font-heading text-white/70">=</span>
-				<div class="relative w-48 h-28 flex items-end justify-center">
-					<div class="absolute bottom-0 w-48 h-24 rounded-b-full bg-cream shadow-lg"></div>
-					<span class="relative pb-6 font-heading font-bold text-xl text-spirit text-center leading-tight px-6">the ecosystem you create</span>
-				</div>
-			</div>
+		<!-- Dreaming -->
+		<div class="mt-24 max-w-5xl mx-auto text-center">
+			<p class="text-2xl md:text-3xl font-heading text-white leading-snug mb-3">
+				We are in the process of imagining and dreaming the kind of world we want to live in.
+			</p>
+			<p class="text-lg text-white/80 mb-10">
+				Women touch many circles and many systems. We are the glue in our societies.
+			</p>
+			<DreamWeb class="rounded-[32px] shadow-2xl overflow-hidden" />
+		</div>
+
+		<!-- The statement -->
+		<div class="mt-24 max-w-4xl mx-auto text-center">
+			<AmazighSymbol name="yaz" color="#C49556" size={48} class="mx-auto mb-8" />
+			<p class="text-3xl md:text-5xl lg:text-6xl font-heading font-bold text-white leading-tight mb-8">
+				I believe that in this next era, women wielding their power and authority for good
+				<span class="text-air">will change the world.</span>
+			</p>
+			<p class="text-xl md:text-2xl text-white/90 mb-10">The world needs you leading now. Let's begin.</p>
+			<Button variant="secondary" size="lg" asChild>
+				<a href={bookingUrl} target="_blank" rel="noopener">Start your transformation</a>
+			</Button>
 		</div>
 	</div>
 </section>
@@ -565,15 +551,16 @@
 		<Metamorphosis class="max-w-3xl mx-auto mb-10" labels={['Where you begin', 'Three months', 'Six months']} />
 
 		<div class="max-w-3xl mx-auto mb-20 rounded-3xl bg-white p-8 md:p-10 shadow-sm text-center">
-			<p class="text-xl md:text-2xl font-heading text-foreground leading-relaxed mb-4">
-				There is a time to stay in the cocoon, and a time to come out. Like a birth: when it is time, it is time.
+			<p class="text-sm text-fire font-semibold mb-4 uppercase tracking-wider">Your transformation is calling</p>
+			<p class="text-2xl md:text-4xl font-heading font-bold text-foreground leading-tight mb-6">
+				The new version of you is ready to be born. Don't wait for the perfect moment.
 			</p>
 			<p class="text-lg text-muted-foreground leading-relaxed mb-8">
-				I act like a doula. I help you birth the new version of yourself. Life is moving now, and we do the work by
-				allowing the process of creation.
+				Life is moving now. I act like a doula: I walk with you and help you birth the new version of yourself, as a human
+				and as a leader.
 			</p>
 			<Button variant="default" size="lg" asChild>
-				<a href={bookingUrl} target="_blank" rel="noopener">I'm ready</a>
+				<a href={bookingUrl} target="_blank" rel="noopener">Begin my transformation now</a>
 			</Button>
 		</div>
 
