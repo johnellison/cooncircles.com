@@ -7,7 +7,7 @@
 	import AmazighSymbol from '$lib/components/AmazighSymbol.svelte';
 	import Metamorphosis from '$lib/components/Metamorphosis.svelte';
 	import Ripple from '$lib/components/Ripple.svelte';
-	import DreamWeb from '$lib/components/DreamWeb.svelte';
+	import RegenWorld from '$lib/components/RegenWorld.svelte';
 
 	const bookingUrl = 'https://calendly.com/fatma-ghedira/30min';
 
@@ -144,10 +144,10 @@
 	];
 
 	const workPhotos = [
-		{ src: '/coaching/work/speaking-window.jpg', alt: 'Fatma speaking to a group in a New York office' },
-		{ src: '/coaching/work/panel-inclusive-leadership.jpg', alt: 'Fatma moderating a panel on inclusive leadership and organisational empathy' },
-		{ src: '/coaching/work/speaking-event.jpg', alt: 'Fatma at an evening event, holding up a vision collage' },
-		{ src: '/coaching/work/workshop-table.jpg', alt: 'A workshop around a long wooden table' }
+		{ src: '/coaching/work/workshop-table.jpg', alt: 'A workshop around a long wooden table' },
+		{ src: '/hero-workshop.jpg', alt: 'A women’s circle under a shaded terrace' },
+		{ src: '/coaching/yellow.jpg', alt: 'Fatma in a yellow and red striped dress' },
+		{ src: '/coaching/women-walking.jpg', alt: 'Fatma walking arm in arm with two women' }
 	];
 
 	// Featured testimonials, with photos in /static/testimonials/.
@@ -242,9 +242,7 @@
 				<p class="text-2xl md:text-3xl font-heading font-bold leading-snug">{line}</p>
 				<p class="text-white/85 mt-2">{sub}</p>
 			</div>
-			<Button variant="secondary" size="lg" asChild>
-				<a href={bookingUrl} target="_blank" rel="noopener" class="shrink-0">{label}</a>
-			</Button>
+			<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-light shrink-0">{label} <span aria-hidden="true">→</span></a>
 		</div>
 	</section>
 {/snippet}
@@ -267,9 +265,7 @@
 					My work is a space for all of it: you, the people around you, and the ecosystem you need to thrive.
 				</p>
 				<div class="flex flex-wrap gap-4">
-					<Button variant="secondary" size="lg" asChild>
-						<a href={bookingUrl} target="_blank" rel="noopener">Start with a chemistry call</a>
-					</Button>
+					<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-light">Start with a chemistry call <span aria-hidden="true">→</span></a>
 					<a href="#how" class="inline-flex items-center px-6 py-3 rounded-md border border-white/40 text-white hover:bg-white/10 transition-colors">
 						How we work together
 					</a>
@@ -446,9 +442,13 @@
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She set clear boundaries with the people closest to her on the team, and said no to the "urgent" meeting that was not urgent.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She stopped stepping in herself every time a team failed to organise, and handed it back to her managers.</span></li>
 							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>We wrote clear role descriptions for the leadership, so everyone knew what was theirs to carry.</span></li>
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She built a leadership group she can actually rely on.</span></li>
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She chose a new role for herself, and opened the next chapter of the business.</span></li>
+							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She stepped into her authority. She stopped waiting for permission and made the decisions that were hers to make.</span></li>
+							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She built a leadership group she can actually rely on, and chose a new role for herself.</span></li>
 						</ul>
+						<p class="mt-6 text-sm italic text-muted-foreground border-l-2 border-fire pl-4">
+							Stepping into our authority is one of the things that holds women back the most. It is often where our work
+							begins.
+						</p>
 					</div>
 				</div>
 			</div>
@@ -524,7 +524,9 @@
 			<p class="text-lg text-white/80 mb-10">
 				Women touch many circles and many systems. We are the glue in our societies.
 			</p>
-			<DreamWeb class="rounded-[32px] shadow-2xl overflow-hidden" />
+			<div class="rounded-[32px] shadow-2xl overflow-hidden border-4 border-white/20">
+				<RegenWorld />
+			</div>
 		</div>
 
 		<!-- The statement -->
@@ -534,10 +536,8 @@
 				I believe that in this next era, women wielding their power and authority for good
 				<span class="text-air">will change the world.</span>
 			</p>
-			<p class="text-xl md:text-2xl text-white/90 mb-10">The world needs you leading now. Let's begin.</p>
-			<Button variant="secondary" size="lg" asChild>
-				<a href={bookingUrl} target="_blank" rel="noopener">Start your transformation</a>
-			</Button>
+			<p class="text-xl md:text-2xl text-white/90 mb-10">The world is asking for you to step into your power.</p>
+			<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-light">Start your transformation <span aria-hidden="true">→</span></a>
 		</div>
 	</div>
 </section>
@@ -556,12 +556,9 @@
 				The new version of you is ready to be born. Don't wait for the perfect moment.
 			</p>
 			<p class="text-lg text-muted-foreground leading-relaxed mb-8">
-				Life is moving now. I act like a doula: I walk with you and help you birth the new version of yourself, as a human
-				and as a leader.
+				Life is moving now. Let's birth the new version of you, as a human and as a leader.
 			</p>
-			<Button variant="default" size="lg" asChild>
-				<a href={bookingUrl} target="_blank" rel="noopener">Begin my transformation now</a>
-			</Button>
+			<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-dark">Begin my transformation now <span aria-hidden="true">→</span></a>
 		</div>
 
 		<div class="relative max-w-6xl mx-auto">
@@ -600,9 +597,7 @@
 		</div>
 
 		<div class="flex justify-center mt-14">
-			<Button variant="default" size="lg" asChild>
-				<a href={bookingUrl} target="_blank" rel="noopener">Book a chemistry call</a>
-			</Button>
+			<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-dark">Book a chemistry call <span aria-hidden="true">→</span></a>
 		</div>
 	</div>
 </section>
@@ -610,11 +605,10 @@
 <!-- Photo strip -->
 <section class="py-16 bg-background overflow-hidden">
 	<div class="flex justify-center items-center gap-5 px-4">
-		<img src="/coaching/yellow.jpg" alt="Fatma in a yellow and red striped dress" class="photo-grade w-40 md:w-48 rounded-lg shadow-lg rotate-[-4deg] object-cover aspect-[2/3]" />
-		<img src="/coaching/women-walking.jpg" alt="Fatma walking arm in arm with two women" class="photo-grade w-44 md:w-56 rounded-lg shadow-lg rotate-[2deg] object-cover aspect-[2/3] hidden sm:block" />
-		<img src="/coaching/garden-full.jpg" alt="Fatma standing in front of a wall of bougainvillea" class="photo-grade w-40 md:w-48 rounded-lg shadow-lg rotate-[-2deg] object-cover aspect-[2/3]" />
-		<img src="/coaching/yellow-plants.jpg" alt="Fatma in sunglasses carrying two plant pots" class="photo-grade w-48 rounded-lg shadow-lg rotate-[2deg] object-cover aspect-[2/3] hidden lg:block" />
-		<img src="/coaching/cats.jpg" alt="Fatma crouching in a courtyard with two cats" class="photo-grade w-40 md:w-48 rounded-lg shadow-lg rotate-[-3deg] object-cover aspect-[2/3] hidden md:block" />
+		<img src="/coaching/work/speaking-window.jpg" alt="Fatma speaking to a group in a New York office" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[-3deg] object-cover aspect-[2/3]" />
+		<img src="/coaching/work/panel-inclusive-leadership.jpg" alt="Fatma moderating a panel on inclusive leadership and organisational empathy" class="photo-grade w-64 md:w-96 rounded-lg shadow-lg rotate-[2deg] object-cover aspect-[4/3] hidden sm:block" />
+		<img src="/coaching/garden-full.jpg" alt="Fatma standing in front of a wall of bougainvillea" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[-2deg] object-cover aspect-[2/3] hidden md:block" />
+		<img src="/coaching/work/speaking-event.jpg" alt="Fatma speaking at an evening event, holding up a vision collage" class="photo-grade w-40 md:w-56 rounded-lg shadow-lg rotate-[3deg] object-cover aspect-[2/3]" />
 	</div>
 </section>
 
@@ -633,17 +627,18 @@
 				<p class="text-sm text-fire font-semibold mb-4 uppercase tracking-wider">About me</p>
 				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">I'm Fatma.</h2>
 				<p class="text-lg text-muted-foreground mb-5 leading-relaxed">
-					I'm an organisational psychologist and executive coach. I studied at Columbia University, where I earned two
-					master's degrees, in forensic psychology and in social-organisational psychology.
+					I'm an organisational psychologist and executive coach. I hold two master's degrees: one in forensic
+					psychology, and one in social-organisational psychology from Columbia University.
 				</p>
 				<p class="text-lg text-muted-foreground mb-5 leading-relaxed">
 					For more than fifteen years I have worked where people are under pressure: psychiatric facilities, juvenile
 					detention centres, prisons, refugee camps, and companies like Google, Snapchat and PwC. For seven years I
-					coached leaders and teams with ThinkHuman.
+					coached leaders and teams with ThinkHuman, a women-led leadership development organisation.
 				</p>
 				<p class="text-lg text-muted-foreground mb-8 leading-relaxed">
 					Today I live in Bali with my family. I coach women leaders, I support their organisations, I facilitate
-					retreats and gatherings, and I am researching one question: do our values travel with us as we move between the systems we belong to?
+					retreats and gatherings, and I am researching what it takes for systems of care to emerge, in families, companies and communities, and what
+					allows them to grow.
 				</p>
 				<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
 					{#each workPhotos as p, i}
@@ -697,14 +692,17 @@
 		<div class="grid grid-cols-1 lg:grid-cols-5 gap-12 max-w-6xl mx-auto items-start">
 			<div class="lg:col-span-2 lg:sticky lg:top-24">
 				<p class="text-sm text-spirit font-semibold mb-4 uppercase tracking-wider">What I'm writing about</p>
-				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">Do our values travel with us?</h2>
+				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">What holds us?</h2>
 				<p class="text-lg text-muted-foreground mb-5 leading-relaxed">
-					Most of us are one person at home, another at work, another in our community. The care we have for our family
-					doesn't always come with us into our company, or into how we see people far away.
+					Forensic psychology taught me where people and systems break, and how good people become part of harm. Now I
+					am studying the other side: what holds.
 				</p>
 				<p class="text-lg text-muted-foreground mb-5 leading-relaxed">
-					This is the question I am living with right now. I write about it in <em>Seeing Together</em>, my journal on
-					Substack.
+					What does it take for care to emerge in a family, a company, a community? What lets it last? I believe our
+					values don't travel by themselves. They travel through relationship.
+				</p>
+				<p class="text-lg text-muted-foreground mb-5 leading-relaxed">
+					I write about it in <em>Seeing Together</em>, my journal on Substack.
 				</p>
 				<a href="https://fatmaghedira.substack.com" target="_blank" rel="noopener" class="text-earth-primary font-semibold hover:underline">All essays in Seeing Together →</a>
 			</div>
@@ -730,14 +728,12 @@
 	<Butterfly class="top-1/2 right-[40%]" color="#f8f2e8" size={14} duration={21} delay={6} />
 	<div class="container mx-auto px-4 md:px-6 text-center max-w-3xl relative z-10">
 		<AmazighSymbol name="yaz" color="#f8f2e8" size={44} class="mx-auto mb-6 opacity-80" />
-		<h2 class="text-3xl md:text-5xl font-bold mb-6 text-white">The time is now to embody the new you.</h2>
+		<h2 class="text-3xl md:text-5xl font-bold mb-6 text-white">The time is <span class="text-air">NOW</span> to embody the new you.</h2>
 		<p class="text-lg md:text-xl text-white/90 mb-4 leading-relaxed">
 			Invest in yourself. Come with me through this journey. We're going to go there now.
 		</p>
 		<p class="text-white/80 mb-10">We start with a free 30-minute chemistry call. No preparation needed.</p>
-		<Button variant="secondary" size="lg" asChild>
-			<a href={bookingUrl} target="_blank" rel="noopener">Book your chemistry call</a>
-		</Button>
+		<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-light text-xl">Book your chemistry call <span aria-hidden="true">→</span></a>
 	</div>
 </section>
 
@@ -745,5 +741,49 @@
 	/* A gentle darker grade on Fatma's photos. Adjust the numbers to taste. */
 	:global(.photo-grade) {
 		filter: brightness(0.88) contrast(1.06) saturate(0.95);
+	}
+
+	/* Calls to action: big pill buttons in the heading font, with a soft glowing pulse. */
+	:global(.cta) {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
+		padding: 1.05rem 2.1rem;
+		border-radius: 9999px;
+		font-family: var(--font-heading, inherit);
+		font-weight: 700;
+		font-size: 1.15rem;
+		letter-spacing: 0.02em;
+		white-space: nowrap;
+		box-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.45);
+		transition: transform 200ms ease, box-shadow 200ms ease;
+		animation: cta-pulse 2.8s ease-in-out infinite;
+	}
+	:global(.cta:hover) {
+		transform: translateY(-2px) scale(1.03);
+		box-shadow: 0 16px 34px -10px rgba(0, 0, 0, 0.5);
+	}
+	:global(.cta span) {
+		transition: transform 200ms ease;
+	}
+	:global(.cta:hover span) {
+		transform: translateX(4px);
+	}
+	:global(.cta-light) {
+		background: #f8f2e8;
+		color: #675032;
+	}
+	:global(.cta-dark) {
+		background: #be5e4f;
+		color: #ffffff;
+	}
+	@keyframes cta-pulse {
+		0%, 100% { outline: 0 solid rgba(196, 149, 86, 0.5); outline-offset: 0; }
+		50% { outline: 6px solid rgba(196, 149, 86, 0); outline-offset: 6px; }
+	}
+	@media (prefers-reduced-motion: reduce) {
+		:global(.cta) {
+			animation: none;
+		}
 	}
 </style>
