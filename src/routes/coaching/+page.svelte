@@ -528,6 +528,22 @@
 			<p class="text-lg text-white/80">
 				Women touch many circles and many systems. We are the glue in our societies.
 			</p>
+			<div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+				<div class="rounded-3xl bg-white/10 border border-white/20 p-8">
+					<p class="text-6xl md:text-7xl font-heading font-bold text-air leading-none mb-4">2.5×</p>
+					<p class="text-white/90 leading-relaxed">Women spend 2.5 times as many hours as men on unpaid care and domestic work.</p>
+				</div>
+				<div class="rounded-3xl bg-white/10 border border-white/20 p-8">
+					<p class="text-6xl md:text-7xl font-heading font-bold text-air leading-none mb-4"><span class="text-2xl align-top">up to </span>4.9×</p>
+					<p class="text-white/90 leading-relaxed">In North Africa and Western Asia, it is up to 4.9 times as many hours.</p>
+				</div>
+				<div class="rounded-3xl bg-cream p-8">
+					<p class="text-6xl md:text-7xl font-heading font-bold text-fire leading-none mb-4">5.8%</p>
+					<p class="text-spirit leading-relaxed">Yet women hold only 5.8% of CEO positions in the world.</p>
+				</div>
+			</div>
+			<p class="mt-8 text-xl md:text-2xl font-heading text-white">We hold everything together. It is time we also lead.</p>
+			<p class="mt-3 text-xs text-white/60">Source: UN Women and UN DESA, Gender Snapshot 2026.</p>
 		</div>
 
 		<!-- The statement -->
