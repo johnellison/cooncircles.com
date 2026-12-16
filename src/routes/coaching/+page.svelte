@@ -7,7 +7,6 @@
 	import AmazighSymbol from '$lib/components/AmazighSymbol.svelte';
 	import Metamorphosis from '$lib/components/Metamorphosis.svelte';
 	import Ripple from '$lib/components/Ripple.svelte';
-	import RegenWorld from '$lib/components/RegenWorld.svelte';
 
 	const bookingUrl = 'https://calendly.com/fatma-ghedira/30min';
 
@@ -234,15 +233,16 @@
 	/>
 </svelte:head>
 
-{#snippet invite(line: string, sub: string, label: string, bg: string)}
-	<section class="relative overflow-hidden py-14 {bg} text-white">
-		<Butterfly class="top-4 right-[14%]" color="#f8f2e8" size={22} duration={16} />
-		<div class="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-6 max-w-5xl">
-			<div class="text-center md:text-left">
-				<p class="text-2xl md:text-3xl font-heading font-bold leading-snug">{line}</p>
-				<p class="text-white/85 mt-2">{sub}</p>
-			</div>
-			<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-light shrink-0">{label} <span aria-hidden="true">→</span></a>
+{#snippet invite(line: string, accent: string, sub: string, label: string, bg: string, accentColor: string)}
+	<section class="relative overflow-hidden py-24 {bg} text-white">
+		<Butterfly class="top-8 right-[12%]" color="#f8f2e8" size={30} duration={16} />
+		<Butterfly class="bottom-10 left-[10%]" color="#f8f2e8" size={16} duration={20} delay={3} />
+		<div class="container mx-auto px-4 md:px-6 max-w-4xl text-center relative z-10">
+			<p class="text-4xl md:text-5xl lg:text-6xl font-heading font-bold leading-tight mb-6">
+				{line} <span class={accentColor}>{accent}</span>
+			</p>
+			<p class="text-xl md:text-2xl text-white/90 mb-10">{sub}</p>
+			<a href={bookingUrl} target="_blank" rel="noopener" class="cta cta-light">{label} <span aria-hidden="true">→</span></a>
 		</div>
 	</section>
 {/snippet}
@@ -334,10 +334,12 @@
 </section>
 
 {@render invite(
-	'Come with me through this journey.',
-	'The time is now to embody the new you.',
-	'Start now',
-	'bg-water'
+	'You were not meant to carry it all alone.',
+	'Come with me.',
+	'This is your time to become the leader, and the woman, you already know you can be.',
+	'Start your journey now',
+	'bg-water',
+	'text-spirit'
 )}
 
 <!-- From everything on me to an ecosystem -->
@@ -486,10 +488,12 @@
 </section>
 
 {@render invite(
-	"Let's create the ecosystem you need to thrive.",
-	'Coaching for you, and organisational development for your business.',
-	'Book a chemistry call',
-	'bg-fire'
+	'Stop holding everything up.',
+	'Build what holds you.',
+	'You, your people and your business, growing together. We build it with you.',
+	'Build my ecosystem',
+	'bg-fire',
+	'text-air'
 )}
 
 <!-- One leader at a time -->
@@ -521,12 +525,9 @@
 			<p class="text-2xl md:text-3xl font-heading text-white leading-snug mb-3">
 				We are in the process of imagining and dreaming the kind of world we want to live in.
 			</p>
-			<p class="text-lg text-white/80 mb-10">
+			<p class="text-lg text-white/80">
 				Women touch many circles and many systems. We are the glue in our societies.
 			</p>
-			<div class="rounded-[32px] shadow-2xl overflow-hidden border-4 border-white/20">
-				<RegenWorld />
-			</div>
 		</div>
 
 		<!-- The statement -->
@@ -698,11 +699,13 @@
 					am studying the other side: what holds.
 				</p>
 				<p class="text-lg text-muted-foreground mb-5 leading-relaxed">
-					What does it take for care to emerge in a family, a company, a community? What lets it last? I believe our
-					values don't travel by themselves. They travel through relationship.
+					What I keep seeing is that what happens inside one person and what happens in the world are not separate. The
+					way we hold each other at home, at work and in our communities is the same thread at different sizes. Systems
+					of care are born when we move between both: looking inward to understand ourselves, and outward to understand
+					each other.
 				</p>
 				<p class="text-lg text-muted-foreground mb-5 leading-relaxed">
-					I write about it in <em>Seeing Together</em>, my journal on Substack.
+					That is what I mean by <em>Seeing Together</em>, and it is the name of my journal on Substack.
 				</p>
 				<a href="https://fatmaghedira.substack.com" target="_blank" rel="noopener" class="text-earth-primary font-semibold hover:underline">All essays in Seeing Together →</a>
 			</div>
