@@ -57,6 +57,36 @@
 		{ label: 'Structure', body: 'What you create to hold the relationships and the mission: roles, decisions, rhythms, skills. So care keeps going when you are not in the room.', color: '#C49556', dot: 'bg-air' }
 	];
 
+	// Case study, told through the three circles.
+	const caseStudy = [
+		{
+			label: 'You',
+			color: '#BE5E4F',
+			points: [
+				'She stepped into her authority, and made the decisions that were hers to make instead of waiting for permission.',
+				'She learned to tell real urgency from pressure, and protected her time for what matters.',
+				'She chose a new role for herself, and opened the next chapter of the business.'
+			],
+			note: 'Stepping into our authority is one of the things that holds women back the most. It is often where our work begins.'
+		},
+		{
+			label: 'Relationships',
+			color: '#6DAAC9',
+			points: [
+				'She separated personal ties from professional roles, so expectations were clear for everyone, including the people closest to her.',
+				'She built a leadership team she can rely on, and gave her managers real ownership.'
+			]
+		},
+		{
+			label: 'Structure',
+			color: '#C49556',
+			points: [
+				'We wrote role descriptions for the leadership, so everyone knew what was theirs to carry.',
+				'Responsibilities that used to land on her now sit with her managers.'
+			]
+		}
+	];
+
 	// Organisational development, alongside the coaching.
 	const odWork = [
 		'Role descriptions, so everyone knows what is theirs',
@@ -396,69 +426,56 @@
 
 <AmazighDivider class="py-12 bg-background" color="#BE5E4F" symbol="yaz" pattern="diamonds" />
 
-<!-- Business -->
+<!-- Case study -->
 <section class="py-24 bg-background">
-	<div class="container mx-auto px-4 md:px-6">
-		<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+	<div class="container mx-auto px-4 md:px-6 max-w-6xl">
+		<div class="flex flex-col md:flex-row md:items-center gap-6 mb-12">
+			<div class="shrink-0 w-20 h-20 rounded-full bg-fire/90 flex items-end justify-center overflow-hidden" aria-hidden="true">
+				<svg viewBox="0 0 80 80" class="w-20 h-20">
+					<path d="M40 18 C 28 18, 22 28, 24 40 C 25 48, 22 54, 18 58 C 26 60, 32 56, 34 52 L46 52 C 48 56, 54 60, 62 58 C 58 54, 55 48, 56 40 C 58 28, 52 18, 40 18 Z" fill="#675032" />
+					<circle cx="40" cy="38" r="11" fill="#f1d9bf" />
+					<path d="M16 80 C 18 64, 28 56, 40 56 C 52 56, 62 64, 64 80 Z" fill="#f8f2e8" />
+				</svg>
+			</div>
 			<div>
-				<p class="text-sm text-fire font-semibold mb-4 uppercase tracking-wider">Relational leadership</p>
-				<h2 class="text-3xl md:text-4xl font-bold mb-8 text-foreground">How you relate becomes how your business runs</h2>
-				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
-					Your business is built on how you relate. Who you hire, and why. Who you decide to invest in as a leader, and
-					who you keep rescuing. Who gets to tell you the truth.
-				</p>
-				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
-					Every one of these choices becomes a process, and every process becomes your culture.
-				</p>
-				<p class="text-lg text-foreground mb-10 leading-relaxed">
-					So when something keeps breaking, I don't only look at the people. I look at what you built, and how you built
-					it.
-				</p>
-				<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-					{#each sessionLines as s}
-						<div class="rounded-2xl {s.color} text-white p-5 shadow-md">
-							<p class="text-3xl font-heading leading-none mb-2 opacity-70">“</p>
-							<p class="font-heading text-lg leading-snug">{s.text}</p>
-						</div>
-					{/each}
+				<p class="text-sm text-fire font-semibold mb-2 uppercase tracking-wider">Case study</p>
+				<h2 class="text-3xl md:text-4xl font-bold text-foreground mb-3">How you relate becomes how your business runs</h2>
+				<div class="flex flex-wrap gap-2">
+					<span class="text-xs rounded-full bg-cream px-3 py-1 text-muted-foreground">A woman CEO leading a growing business</span>
+					<span class="text-xs rounded-full bg-cream px-3 py-1 text-muted-foreground">Coaching + organisational development</span>
+					<span class="text-xs rounded-full bg-cream px-3 py-1 text-muted-foreground">One year</span>
 				</div>
 			</div>
-			<div class="relative">
-				<div class="absolute -bottom-4 -right-4 w-full h-full rounded-2xl bg-air/40 rotate-[2deg]"></div>
-				<div class="relative rounded-2xl bg-white shadow-lg overflow-hidden">
-					<div class="bg-cream px-8 md:px-10 py-6 flex items-center gap-5">
-						<div class="shrink-0 w-20 h-20 rounded-full bg-fire/90 flex items-end justify-center overflow-hidden" aria-hidden="true">
-							<svg viewBox="0 0 80 80" class="w-20 h-20">
-								<path d="M40 18 C 28 18, 22 28, 24 40 C 25 48, 22 54, 18 58 C 26 60, 32 56, 34 52 L46 52 C 48 56, 54 60, 62 58 C 58 54, 55 48, 56 40 C 58 28, 52 18, 40 18 Z" fill="#675032" />
-								<circle cx="40" cy="38" r="11" fill="#f1d9bf" />
-								<path d="M16 80 C 18 64, 28 56, 40 56 C 52 56, 62 64, 64 80 Z" fill="#f8f2e8" />
-							</svg>
-						</div>
-						<div>
-							<p class="text-xs text-fire font-semibold uppercase tracking-wider mb-1">Client story</p>
-							<p class="text-xl font-bold text-foreground leading-snug">A woman CEO leading a growing business</p>
-							<div class="flex flex-wrap gap-2 mt-2">
-								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">Coaching + organisational development</span>
-								<span class="text-xs rounded-full bg-white px-3 py-1 text-muted-foreground">One year</span>
-							</div>
-						</div>
-					</div>
-					<div class="p-8 md:p-10">
-						<p class="text-sm text-muted-foreground font-semibold mb-4 uppercase tracking-wider">What changed for her</p>
-						<ul class="space-y-4 text-muted-foreground leading-relaxed">
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She set clear boundaries with the people closest to her on the team, and said no to the "urgent" meeting that was not urgent.</span></li>
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She stopped stepping in herself every time a team failed to organise, and handed it back to her managers.</span></li>
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>We wrote clear role descriptions for the leadership, so everyone knew what was theirs to carry.</span></li>
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She stepped into her authority. She stopped waiting for permission and made the decisions that were hers to make.</span></li>
-							<li class="flex gap-3"><span class="text-fire font-bold">✦</span><span>She built a leadership group she can actually rely on, and chose a new role for herself.</span></li>
-						</ul>
-						<p class="mt-6 text-sm italic text-muted-foreground border-l-2 border-fire pl-4">
-							Stepping into our authority is one of the things that holds women back the most. It is often where our work
-							begins.
-						</p>
-					</div>
+		</div>
+
+		<p class="text-xl font-heading text-foreground mb-10 border-l-4 border-fire pl-5">
+			Where she began: everything came back to her. Where she is now: an ecosystem that carries the business with her.
+		</p>
+
+		<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+			{#each caseStudy as c}
+				<div class="rounded-2xl bg-white shadow-sm border-t-4 p-7" style="border-top-color:{c.color}">
+					<p class="font-heading font-bold text-xl text-foreground mb-4">{c.label}</p>
+					<ul class="space-y-3 text-muted-foreground leading-relaxed">
+						{#each c.points as pt}
+							<li class="flex gap-3"><span class="font-bold" style="color:{c.color}">✦</span><span>{pt}</span></li>
+						{/each}
+					</ul>
+					{#if c.note}
+						<p class="mt-5 text-sm italic text-muted-foreground border-l-2 pl-3" style="border-color:{c.color}">{c.note}</p>
+					{/if}
 				</div>
-			</div>
+			{/each}
+		</div>
+
+		<p class="text-sm text-muted-foreground font-semibold mb-4 uppercase tracking-wider text-center">What I hear from women leaders</p>
+		<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+			{#each sessionLines as s}
+				<div class="rounded-2xl {s.color} text-white p-5 shadow-md">
+					<p class="text-3xl font-heading leading-none mb-2 opacity-70">“</p>
+					<p class="font-heading text-lg leading-snug">{s.text}</p>
+				</div>
+			{/each}
 		</div>
 	</div>
 </section>
