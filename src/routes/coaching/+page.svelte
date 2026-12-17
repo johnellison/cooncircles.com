@@ -50,12 +50,11 @@
 		{ text: 'You are not just running a business, you are building people.', color: 'bg-water' }
 	];
 
-	// The ecosystem she builds around herself, so she is not carrying it alone.
-	const ecosystem = [
-		{ label: 'Relationships', body: 'People who support you, and who can also challenge you.', color: 'bg-fire', x: 70, y: 60 },
-		{ label: 'Processes', body: 'So decisions and responsibility are shared, not all waiting for you.', color: 'bg-water', x: 330, y: 60 },
-		{ label: 'Communication', body: 'So people can disagree with you, safely, and still feel they belong.', color: 'bg-air', x: 70, y: 260 },
-		{ label: 'Skills', body: "Yours and your team's, so together you can do the hard things.", color: 'bg-spirit', x: 330, y: 260 }
+	// Three circles that overlap: the ecosystem a woman leader grows around herself.
+	const circles = [
+		{ label: 'You', body: 'The mission comes from you: your values, your vision, your authority. When you are rooted, everything you build has a centre.', color: '#BE5E4F', dot: 'bg-fire' },
+		{ label: 'Relationships', body: 'The people who carry the mission with you, and who hold you too. Trust, honest conversations, repair.', color: '#6DAAC9', dot: 'bg-water' },
+		{ label: 'Structure', body: 'What you create to hold the relationships and the mission: roles, decisions, rhythms, skills. So care keeps going when you are not in the room.', color: '#C49556', dot: 'bg-air' }
 	];
 
 	// Organisational development, alongside the coaching.
@@ -356,33 +355,39 @@
 				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">From "everything is on me" to an ecosystem that supports you</h2>
 				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
 					"I'm burning out. Everything is on me." This is where so many women leaders are when they come to me. To be able to
-					thrive, you need to create an ecosystem around you. Then the question becomes:
+					thrive, you don't need to carry more. You need three circles that hold each other:
 				</p>
 				<p class="text-xl font-heading text-foreground mb-8 leading-relaxed border-l-4 border-fire pl-5">
-					How do I create an ecosystem of relationships, process, communication and skills that can help me feel supported
-					in the long run?
+					Not more on you. An ecosystem around you.
 				</p>
-				<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-					{#each ecosystem as e}
-						<div class="rounded-xl bg-white p-5 shadow-sm">
-							<p class="flex items-center gap-2 font-bold text-foreground mb-1"><span class="w-3 h-3 rounded-full {e.color}"></span>{e.label}</p>
-							<p class="text-sm text-muted-foreground leading-relaxed">{e.body}</p>
+				<div class="space-y-5 mb-8">
+					{#each circles as c}
+						<div>
+							<p class="flex items-center gap-2 font-heading font-bold text-lg text-foreground mb-1"><span class="w-3 h-3 rounded-full {c.dot}"></span>{c.label}</p>
+							<p class="text-muted-foreground leading-relaxed">{c.body}</p>
 						</div>
 					{/each}
 				</div>
+				<p class="text-lg text-foreground leading-relaxed">
+					Each one feeds the others. When the structure holds, the relationships can breathe. When the relationships are
+					alive, you are given back to yourself. That is a regenerative ecosystem: it gives back the energy it takes.
+				</p>
 			</div>
 			<div aria-hidden="true">
-				<svg viewBox="0 0 400 320" class="w-full h-auto">
-					<path d="M70 60 L330 60 L330 260 L70 260 Z" fill="none" stroke="#675032" stroke-width="1.4" stroke-dasharray="5 6" opacity="0.35" />
-					{#each ecosystem as e}
-						<path d="M200 160 L{e.x} {e.y}" stroke="#675032" stroke-width="2" opacity="0.4" class="eco-line" />
-					{/each}
-					{#each ecosystem as e, i}
-						<circle cx={e.x} cy={e.y} r="52" fill={['#BE5E4F', '#6DAAC9', '#C49556', '#765E85'][i]} />
-						<text x={e.x} y={e.y + 4} text-anchor="middle" fill="#ffffff" font-size={e.label.length > 10 ? 11 : 13} font-weight="700">{e.label}</text>
-					{/each}
-					<circle cx="200" cy="160" r="40" fill="#f8f2e8" stroke="#675032" stroke-width="2" />
-					<text x="200" y="166" text-anchor="middle" fill="#675032" font-size="18" font-weight="700">You</text>
+				<svg viewBox="0 0 440 420" class="w-full h-auto max-w-lg mx-auto">
+					<g class="breathe" style="mix-blend-mode:multiply">
+						<circle cx="220" cy="150" r="122" fill="#BE5E4F" opacity="0.55" />
+						<circle cx="150" cy="268" r="122" fill="#6DAAC9" opacity="0.55" />
+						<circle cx="290" cy="268" r="122" fill="#C49556" opacity="0.55" />
+					</g>
+					<text x="220" y="92" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700" font-family="var(--font-heading, serif)">You</text>
+					<text x="100" y="318" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700" font-family="var(--font-heading, serif)">Relationships</text>
+					<text x="340" y="318" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700" font-family="var(--font-heading, serif)">Structure</text>
+					<text x="158" y="196" text-anchor="middle" fill="#ffffff" font-size="13" font-style="italic">trust</text>
+					<text x="282" y="196" text-anchor="middle" fill="#ffffff" font-size="13" font-style="italic">mission</text>
+					<text x="220" y="312" text-anchor="middle" fill="#ffffff" font-size="13" font-style="italic">care that lasts</text>
+					<circle cx="220" cy="230" r="30" fill="#f8f2e8" />
+					<text x="220" y="234" text-anchor="middle" fill="#675032" font-size="11" font-weight="700">ecosystem</text>
 				</svg>
 			</div>
 		</div>
@@ -468,7 +473,7 @@
 			</div>
 			<div class="order-1 lg:order-2">
 				<p class="text-sm text-water font-semibold mb-4 uppercase tracking-wider">Organisational development</p>
-				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">The systems that hold your growth</h2>
+				<h2 class="text-3xl md:text-4xl font-bold mb-6 text-foreground">The structures that hold your growth</h2>
 				<p class="text-lg text-muted-foreground mb-6 leading-relaxed">
 					When you grow as a human and as a leader, the systems around you need to grow too. Otherwise everything comes
 					back to you. So alongside our coaching, we build the human systems that support you, your people and the
@@ -760,6 +765,22 @@
 	/* A gentle darker grade on Fatma's photos. Adjust the numbers to taste. */
 	:global(.photo-grade) {
 		filter: brightness(0.88) contrast(1.06) saturate(0.95);
+	}
+
+	/* The three circles breathe slowly, like something alive. */
+	.breathe circle {
+		transform-box: fill-box;
+		transform-origin: center;
+		animation: breathe 6s ease-in-out infinite alternate;
+	}
+	.breathe circle:nth-child(2) { animation-delay: -2s; }
+	.breathe circle:nth-child(3) { animation-delay: -4s; }
+	@keyframes breathe {
+		from { transform: scale(0.97); }
+		to { transform: scale(1.03); }
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.breathe circle { animation: none; }
 	}
 
 	/* Calls to action: big pill buttons in the heading font, with a soft glowing pulse. */
